@@ -1,4 +1,4 @@
-const CACHE_NAME = "atomia-cache-v1";
+const CACHE_NAME = "atomia-cache-v14";
 const CORE_ASSETS = [
   "./",
   "./index.html",

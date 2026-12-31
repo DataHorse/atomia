@@ -551,3 +551,35 @@ footer.copyright{ text-align:center; color:var(--text-dim); font-size:.68rem; pa
   .fill-tray{ max-height:26vh; }
 }
 
+
+/* ---- tray search ---- */
+.tray-search{
+  display:flex; align-items:center; gap:8px; margin-top:16px; padding:0 12px;
+  background:var(--bg-panel-2); border:1.5px solid #46608F; border-radius:999px; height:42px;
+}
+.tray-search:focus-within{ border-color:var(--accent); box-shadow:0 0 0 3px rgba(79,216,235,.18); }
+.tray-search input{
+  flex:1; min-width:0; background:transparent; border:none; outline:none; color:var(--text-hi);
+  font:inherit; font-size:16px; font-weight:700;
+}
+.tray-search input::placeholder{ color:var(--text-dim); font-weight:600; }
+.ts-icon{ font-size:.9rem; opacity:.85; }
+.ts-clear{ width:24px; height:24px; border-radius:50%; border:none; background:#46608F; color:var(--text-hi); cursor:pointer; font-size:.7rem; }
+.tray-search + .fill-tray{ margin-top:8px; }
+
+/* ---- richer family guide ---- */
+.guide-body{ min-width:0; }
+.guide-count{ color:var(--text-dim); font-weight:700; }
+.guide-headline{ font-weight:800; font-size:.86rem; color:var(--text-hi); margin:2px 0 6px; line-height:1.35; }
+.guide-body p{ font-size:.8rem; color:var(--text-mid); line-height:1.5; margin:0 0 8px; }
+.guide-body p b, .guide-headline em{ color:var(--text-hi); }
+.guide-trick{ background:var(--bg-panel-2); border:1px solid var(--line); border-radius:12px; padding:10px 12px; margin-top:4px; }
+.gm-title{ font-size:.7rem; font-weight:800; text-transform:uppercase; letter-spacing:.05em; color:var(--accent); margin-bottom:4px; }
+.gm-line{ font-size:.82rem; font-weight:800; color:var(--text-hi); line-height:1.4; margin-bottom:6px; }
+.gm-line:last-child{ margin-bottom:0; }
+.gm-small{ font-weight:600; font-size:.72rem; color:var(--text-mid); }
+#guideCard{ max-height:88vh; }
+
+.fill-tile, .fill-grid .pt-cell.target.placed, .drag-ghost{
+  -webkit-touch-callout:none; -webkit-user-drag:none; -webkit-tap-highlight-color:transparent;
+}

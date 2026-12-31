@@ -7,17 +7,18 @@
 
   /* ---------- Category metadata ---------- */
   var CATS = [
-    { key: "alkali-metal", label: "Alkali metals", desc: "Super-reactive metals in the first column. They react violently with water and are never found alone in nature." },
-    { key: "alkaline-earth", label: "Alkaline earth", desc: "Reactive shiny metals in the second column — found in bones, fireworks, and chalk." },
-    { key: "transition-metal", label: "Transition metals", desc: "The big middle block of sturdy, shiny metals — iron, gold, copper, and most metals you use every day." },
-    { key: "post-transition-metal", label: "Post-transition", desc: "Softer, weaker metals like aluminum, tin, and lead — not as tough as the transition metals." },
-    { key: "metalloid", label: "Metalloids", desc: "In-between elements that act part metal, part nonmetal — like silicon, used in computer chips." },
-    { key: "nonmetal", label: "Nonmetals", desc: "Elements essential for life, like carbon, nitrogen, and phosphorus — usually gases or dull solids." },
-    { key: "halogen", label: "Halogens", desc: "Very reactive nonmetals used in things like toothpaste (fluorine) and pool cleaner (chlorine)." },
-    { key: "noble-gas", label: "Noble gases", desc: "Elements that barely react with anything else — used to fill balloons and glowing signs." },
-    { key: "lanthanide", label: "Lanthanides", desc: "Rare-earth metals used in magnets, lasers, and the screen you might be reading this on." },
-    { key: "actinide", label: "Actinides", desc: "Heavy elements, many of them radioactive, like uranium and plutonium — used in energy and research." }
+    { key: "alkali-metal", label: "Alkali metals", desc: "Super-reactive metals in the first column. They react violently with water and are never found alone in nature.", story: { headline: "Super-reactive metals that <em>love</em> to react! 💥", paras: ["Alkali metals live in the very first column of the table: lithium, sodium, potassium, rubidium, caesium and francium. Each one has just <b>one</b> lonely electron in its outer shell, and it is desperate to give that electron away.", "Because they let go of that electron so easily, they react super fast with other things — especially water. Drop a lump of sodium or potassium in water and it fizzes, zooms around and can even burst into flames! That's why they're never found on their own in nature, and scientists keep them stored under oil.", "The name <i>alkali</i> comes from the Arabic <i>al-qali</i> (\"the ashes\"), because people first got these metals from plant ashes. They are so soft you can cut them with a butter knife!"], tricks: ["Lions Never Kiss Rude Cats, Frogs — Li, Na, K, Rb, Cs, Fr."] } },
+    { key: "alkaline-earth", label: "Alkaline earth", desc: "Reactive shiny metals in the second column — found in bones, fireworks, and chalk.", story: { headline: "Shiny, strong metals that build bones and light up the sky 🎆", paras: ["The alkaline earth metals — beryllium, magnesium, calcium, strontium, barium and radium — sit in the second column. They have <b>two</b> electrons to give away, so they're reactive, but a bit calmer than the alkali metals next door.", "You carry them around every day: calcium makes your bones and teeth strong, and magnesium is in leaves and in the sparkly white flame of a sparkler. Strontium makes fireworks red and barium makes them green!", "Long ago, chemists called any crumbly, non-melting powder an <i>earth</i>. These ones made water 'alkaline' (the opposite of sour), so they became the <i>alkaline earths</i>."], tricks: ["Beautiful Mermaids Can Sing, Bark &amp; Roar — Be, Mg, Ca, Sr, Ba, Ra."] } },
+    { key: "transition-metal", label: "Transition metals", desc: "The big middle block of sturdy, shiny metals — iron, gold, copper, and most metals you use every day.", story: { headline: "The tough, shiny metals you use every single day 🔧", paras: ["This is the big middle block of the table, with 38 elements — iron, copper, gold, silver, zinc, titanium and many more. They're hard, shiny, great at carrying electricity and heat, and strong enough to build bridges, coins, wires and jewellery.", "They're called <i>transition</i> metals because they form a bridge — a <i>transition</i> — between the super-reactive metals on the left and the calmer elements on the right. Their electrons can be shared out in many different ways, so they make lots of colourful compounds: rust is red, copper roofs turn green, and gems get their colours from them.", "Fun fact: the magnets and the batteries in your toys are full of transition metals!"], tricks: ["Scary Tigers Visit Crazy Mice; Fierce Cats Nibble Cute Zebras — Sc, Ti, V, Cr, Mn, Fe, Co, Ni, Cu, Zn (the first row)."] } },
+    { key: "post-transition-metal", label: "Post-transition", desc: "Softer, weaker metals like aluminum, tin, and lead — not as tough as the transition metals.", story: { headline: "The softer metals that come <i>after</i> the transition block 🥫", paras: ["These metals — aluminium, gallium, indium, tin, thallium, lead, bismuth and a few super-heavy ones — sit to the right of the transition metals. They're still metals, but they're usually <b>softer, weaker and melt at lower temperatures</b>.", "You know many of them: aluminium is in drinks cans and foil, tin coats food cans, and lead was used in old pipes and paints. Gallium is so soft it can melt in your hand!", "The name is simple: <i>post</i> means 'after', so they're the metals that come <i>after</i> the transition metals."], tricks: ["All Good Inventors Sell Tiny Pet Bugs — Al, Ga, In, Sn, Tl, Pb, Bi."] } },
+    { key: "metalloid", label: "Metalloids", desc: "In-between elements that act part metal, part nonmetal — like silicon, used in computer chips.", story: { headline: "Half metal, half nonmetal — the table's in-betweeners 🧩", paras: ["Metalloids — boron, silicon, germanium, arsenic, antimony, tellurium and polonium — sit along the staircase line between metals and nonmetals. They look shiny like metals, but they're brittle like nonmetals, and they carry electricity only <i>a little</i>.", "That 'sometimes yes, sometimes no' behaviour makes them perfect for <b>computer chips</b>: silicon can be switched between conducting and not conducting, and that's how your phone and tablet think!", "<i>Metalloid</i> means 'like a metal' (<i>-oid</i> = 'looks like'), since they resemble metals but aren't quite the real thing."], tricks: ["Boys Sit Geeking Around, Sipping Tea, Politely — B, Si, Ge, As, Sb, Te, Po."] } },
+    { key: "nonmetal", label: "Nonmetals", desc: "Elements essential for life, like carbon, nitrogen, and phosphorus — usually gases or dull solids.", story: { headline: "The elements that make up <i>you</i>! 🌱", paras: ["Hydrogen, carbon, nitrogen, oxygen, phosphorus, sulfur and selenium are the nonmetals. They're usually dull (not shiny), brittle when solid, and bad at carrying heat and electricity — the opposite of metals.", "But don't underestimate them: most of your body is made of <b>carbon, hydrogen, oxygen and nitrogen</b>. They're in the air you breathe, the water you drink and every living plant and animal. Without nonmetals, there would be no life!", "They're simply named for what they're <i>not</i>: they're the elements that are <b>not</b> metals."], tricks: ["Hungry Cats Never Overlook Pizza, Sausage, Seafood — H, C, N, O, P, S, Se."] } },
+    { key: "halogen", label: "Halogens", desc: "Very reactive nonmetals used in things like toothpaste (fluorine) and pool cleaner (chlorine).", story: { headline: "The 'salt-makers' — very reactive and very useful 🧂", paras: ["Halogens — fluorine, chlorine, bromine, iodine, astatine and tennessine — are one electron short of a full outer shell, so they <b>grab</b> electrons from other atoms really eagerly. That makes them very reactive, and some of them are even dangerous in their pure form.", "When a halogen grabs an electron from a metal, they make <b>salts</b>: sodium + chlorine = table salt! Fluorine protects your teeth in toothpaste and chlorine keeps swimming pools clean.", "The name <i>halogen</i> comes from Greek: <i>halos</i> = 'salt' and <i>gen</i> = 'maker'. So halogen means 'salt-maker'."], tricks: ["Fierce Clams Break Into Atlantic Tides — F, Cl, Br, I, At, Ts."] } },
+    { key: "noble-gas", label: "Noble gases", desc: "Elements that barely react with anything else — used to fill balloons and glowing signs.", story: { headline: "They're called <i>noble</i> gases because they act like royalty — they don't mix with anyone else! 👑", paras: ["Most elements are super reactive — they want to bond and make compounds. But noble gases — helium, neon, argon, krypton, xenon, radon and oganesson — already have a <b>full outer shell</b> of electrons. So they're already stable and happy on their own. They basically say: <i>\"No thanks, I'm good by myself.\"</i>", "That's just like how old European nobles thought they were too good to mix with common people. Scientists borrowed that idea! That's why you see neon glowing in signs all alone, and helium just floating away — they don't react with much at all."], tricks: ["He Never Arrived; Karen Xeroxed Randy's Papers - OG<br><span class=\"gm-small\">He = Helium, Ne(ver) = Neon, Ar(rived) = Argon, Kr (Karen) = Krypton, Xe(roxed) = Xenon, Rn (Randy's) = Radon, OG = Oganesson.</span>", "He Needs A Kiss, Xena Ran! 😂<br><span class=\"gm-small\">He = Helium, Ne(eds) = Neon, A = Argon, K(iss) = Krypton, Xe(na) = Xenon, Ran = Radon, OG = Oganesson.</span>"] } },
+    { key: "lanthanide", label: "Lanthanides", desc: "Rare-earth metals used in magnets, lasers, and the screen you might be reading this on.", story: { headline: "The shiny 'rare earth' metals hiding below the table 🧲", paras: ["The 15 lanthanides, from lanthanum to lutetium, are pulled out and placed in a row underneath the main table. If they stayed in their spot they'd make the table too wide to fit on a page!", "They're soft, silvery metals that are not actually that rare, but they're hard to separate from each other. Today they're everywhere: super-strong magnets in headphones and wind turbines, the glowing colours in your TV and phone screen, and lasers.", "The name comes from lanthanum, which is from the Greek <i>lanthanein</i> — 'to lie hidden', because they were so hard to find and tell apart."], tricks: ["Lazy Cats Praise Nice Pink Smoothies, Eating Gooey Tasty Dumplings, Hot Eggs, Tuna, Yogurt, Lunch — La, Ce, Pr, Nd, Pm, Sm, Eu, Gd, Tb, Dy, Ho, Er, Tm, Yb, Lu."] } },
+    { key: "actinide", label: "Actinides", desc: "Heavy elements, many of them radioactive, like uranium and plutonium — used in energy and research.", story: {"headline": "The heavy, radioactive giants at the bottom ☢️", "paras": ["The 15 actinides, from actinium to lawrencium, are the heavy elements in the second row below the table. Most of them are <b>radioactive</b>: their huge atoms are unstable and slowly break apart, giving off energy.", "Uranium and plutonium are used to make electricity in nuclear power stations, and a tiny bit of americium is inside many smoke alarms! Many actinides were made by scientists in labs and don't exist in nature at all.", "Named after actinium, from the Greek <i>aktis</i> = 'ray' — because of the invisible rays they give off."], "tricks": ["Ants Think Pandas Use Nice Purple Aeroplanes, Carrying Big Cats, Escaping From Mad Noisy Lions — Ac, Th, Pa, U, Np, Pu, Am, Cm, Bk, Cf, Es, Fm, Md, No, Lr."]} }
   ];
+  function catCount(key) { return ELEMENTS.filter(function (e) { return e.category === key; }).length; }
   var CAT_LABEL = {}, CAT_DESC = {};
   CATS.forEach(function (c) { CAT_LABEL[c.key] = c.label; CAT_DESC[c.key] = c.desc; });
 
@@ -83,13 +84,19 @@
     var list = document.getElementById("guideList");
     list.innerHTML = "";
     CATS.forEach(function (c) {
+      var st = c.story;
+      var body = '<div class="guide-headline">' + st.headline + '</div>' +
+        st.paras.map(function (p) { return '<p>' + p + '</p>'; }).join("") +
+        '<div class="guide-trick"><div class="gm-title">🧠 Memory ' + (st.tricks.length > 1 ? 'tricks' : 'trick') + '</div>' +
+        st.tricks.map(function (t) { return '<div class="gm-line">' + t + '</div>'; }).join("") + '</div>';
       var row = document.createElement("div");
       row.className = "guide-item";
       row.innerHTML =
         '<span class="guide-dot" style="background:' + catColor(c.key) + '"></span>' +
-        '<div><div class="guide-name">' + c.label + '</div><div class="guide-desc">' + c.desc + '</div></div>';
+        '<div class="guide-body"><div class="guide-name">' + c.label + ' <span class="guide-count">(' + catCount(c.key) + ')</span></div>' + body + '</div>';
       list.appendChild(row);
     });
+    document.getElementById("guideCard").scrollTop = 0;
   }
   function openGuide() { buildGuideList(); guideOverlay.classList.remove("hidden"); }
   function closeGuide() { guideOverlay.classList.add("hidden"); }
@@ -115,10 +122,25 @@
     if (name === "quiz") { resetQuizToIntro(); renderBestScores(); }
     cleanupAllDrags();
   }
+  function roundInProgress() {
+    if (document.body.getAttribute("data-view") !== "quiz") return false;
+    var playing = !document.getElementById("quizPlay").classList.contains("hidden");
+    var filling = !document.getElementById("fillPlay").classList.contains("hidden");
+    return (playing && !!quizState) || (filling && !!fillState && !fillState.graded);
+  }
+  function navigate(name) {
+    if (roundInProgress()) {
+      if (name === "quiz") return; // already in the quiz tab: keep playing
+      askConfirm("Exit the quiz?", "You're in the middle of a quiz. If you leave now, your progress in this round will be lost.", "Exit quiz")
+        .then(function (ok) { if (ok) showView(name); });
+      return;
+    }
+    showView(name);
+  }
   document.querySelectorAll(".nav-btn").forEach(function (btn) {
-    btn.addEventListener("click", function () { showView(btn.dataset.view); });
+    btn.addEventListener("click", function () { navigate(btn.dataset.view); });
   });
-  document.getElementById("streakBtn").addEventListener("click", function () { showView("progress"); });
+  document.getElementById("streakBtn").addEventListener("click", function () { navigate("progress"); });
 
   /* ==========================================================
      FLASHCARDS
@@ -130,10 +152,10 @@
   function buildChips() {
     var row = document.getElementById("categoryChips");
     row.innerHTML = "";
-    var allChip = makeChip("all", "All elements", null);
+    var allChip = makeChip("all", "All elements (" + ELEMENTS.length + ")", null);
     row.appendChild(allChip);
     CATS.forEach(function (c) {
-      row.appendChild(makeChip(c.key, c.label, catColor(c.key)));
+      row.appendChild(makeChip(c.key, c.label + " (" + catCount(c.key) + ")", catColor(c.key)));
     });
   }
   function makeChip(key, label, color) {
@@ -502,7 +524,7 @@
      FILL THE TABLE — real drag & drop, free placement, submit to check
      ========================================================== */
   var FILL_SECTIONS = [
-    { key: "1", group: "By period", label: "Period 1", kind: "period" },
+    { key: "1", group: "By period", label: "Period 1", kind: "period", story: { headline: "The heavy, radioactive giants at the bottom ☢️", paras: ["The 15 actinides, from actinium to lawrencium, are the heavy elements in the second row below the table. Most of them are <b>radioactive</b>: their huge atoms are unstable and slowly break apart, giving off energy.", "Uranium and plutonium are used to make electricity in nuclear power stations, and a tiny bit of americium is inside many smoke alarms! Many actinides were made by scientists in labs and don't exist in nature at all.", "Named after actinium, from the Greek <i>aktis</i> = 'ray' — because of the invisible rays they give off."], tricks: ["Ants Think Pandas Use Nice Purple Aeroplanes, Carrying Big Cats, Escaping From Mad Noisy Lions — Ac, Th, Pa, U, Np, Pu, Am, Cm, Bk, Cf, Es, Fm, Md, No, Lr."] } },
     { key: "2", group: "By period", label: "Period 2", kind: "period" },
     { key: "3", group: "By period", label: "Period 3", kind: "period" },
     { key: "4", group: "By period", label: "Period 4", kind: "period" },
@@ -587,6 +609,8 @@
       trayOrder: shuffled(els).map(function (e) { return e.number; }),
       graded: false
     };
+    var ts = document.getElementById("traySearch");
+    ts.value = ""; document.getElementById("traySearchClear").classList.add("hidden");
     showQuizPane("fillPlay");
     buildFillGrid();
     buildFillTray();
@@ -657,6 +681,27 @@
     });
   }
 
+  // Search only looks at letters (symbol / name). Digits are ignored on purpose so that
+  // typing an atomic number can never be used to find an element.
+  function trayQuery() {
+    var inp = document.getElementById("traySearch");
+    return inp ? inp.value.replace(/[^A-Za-z]/g, "").toLowerCase() : "";
+  }
+  (function () {
+    var inp = document.getElementById("traySearch"), clr = document.getElementById("traySearchClear");
+    inp.addEventListener("input", function () {
+      var cleaned = inp.value.replace(/[0-9]/g, "");
+      if (cleaned !== inp.value) inp.value = cleaned;
+      clr.classList.toggle("hidden", !inp.value);
+      if (fillState) buildFillTray();
+    });
+    clr.addEventListener("click", function () {
+      inp.value = ""; clr.classList.add("hidden");
+      if (fillState) buildFillTray();
+      inp.focus();
+    });
+  })();
+
   function buildFillTray() {
     var tray = document.getElementById("fillTray");
     tray.innerHTML = "";
@@ -667,6 +712,17 @@
     if (!remaining.length) {
       tray.innerHTML = '<span class="fill-tray-empty">All tiles placed — hit Submit to check!</span>';
       return;
+    }
+    var q = trayQuery();
+    if (q) {
+      remaining = remaining.filter(function (n) {
+        var el = elById(n);
+        return el.symbol.toLowerCase().indexOf(q) === 0 || el.name.toLowerCase().indexOf(q) === 0;
+      });
+      if (!remaining.length) {
+        tray.innerHTML = '<span class="fill-tray-empty">No waiting tiles match "' + q.replace(/[<>&"]/g, "") + '".</span>';
+        return;
+      }
     }
     remaining.forEach(function (n) { tray.appendChild(makeTile(elById(n))); });
   }
@@ -893,6 +949,17 @@
   function onPointerCancel(e) { finishDrag(e.pointerId, true); }
 
   document.getElementById("fillPlay").addEventListener("pointerdown", onPointerDown);
+  // Touch-screen hardening (Windows/Chromebook touch laptops etc.):
+  // - a press-and-hold must not open the long-press context menu (it cancels the drag)
+  // - the page must not scroll/zoom under a finger that is carrying a tile
+  // - tiles must never start a native text/image drag
+  document.getElementById("fillPlay").addEventListener("contextmenu", function (e) {
+    if (e.target.closest && (e.target.closest(".fill-tile") || e.target.closest(".pt-cell.target.placed"))) e.preventDefault();
+  });
+  document.getElementById("fillPlay").addEventListener("dragstart", function (e) { e.preventDefault(); });
+  document.addEventListener("touchmove", function (e) {
+    if (activeDrags.size && e.cancelable) e.preventDefault();
+  }, { passive: false });
   document.addEventListener("pointermove", onPointerMove);
   document.addEventListener("pointerup", onPointerUp);
   document.addEventListener("pointercancel", onPointerCancel);
@@ -900,7 +967,9 @@
   window.addEventListener("pointercancel", onPointerCancel);
   // A finger dragged off the edge of the screen can leave the document
   // without ever firing pointerup/pointercancel on some browsers.
-  document.addEventListener("pointerleave", function (e) { finishDrag(e.pointerId, true); });
+  document.addEventListener("pointerleave", function (e) {
+    if (e.target === document && e.pointerType === "mouse") finishDrag(e.pointerId, true);
+  });
   // Last-resort watchdog: if a pointer stops sending move events entirely
   // (frozen mid-gesture) for a couple of seconds, treat it as abandoned
   // rather than leaving its ghost on screen forever.
@@ -910,7 +979,7 @@
     // snapshot the ids first: finishDrag mutates the map we'd be iterating
     var stale = [];
     activeDrags.forEach(function (d, id) {
-      if (now - d.lastSeen > 2500) stale.push(id);
+      if (now - d.lastSeen > (d.moved ? 2500 : 12000)) stale.push(id);
     });
     stale.forEach(function (id) { finishDrag(id, true); });
   }, 500);

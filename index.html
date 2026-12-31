@@ -184,6 +184,11 @@
       <div class="table-scroll">
         <div class="periodic-grid fill-grid" id="fillGrid"></div>
       </div>
+      <div class="tray-search">
+        <span class="ts-icon" aria-hidden="true">🔍</span>
+        <input type="text" id="traySearch" placeholder="Search waiting tiles (e.g. C or carbon)" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Search waiting tiles by symbol or name">
+        <button type="button" class="ts-clear hidden" id="traySearchClear" aria-label="Clear search">✕</button>
+      </div>
       <div class="fill-tray" id="fillTray"></div>
       <p class="fill-hint">Drag a tile onto a dashed slot. Drag a placed tile back to the tray to undo.</p>
       <div class="fill-toolbar">
